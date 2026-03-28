@@ -1,0 +1,20 @@
+packages:
+  "framer-motion": "For smooth scroll reveal animations and page transitions"
+  "react-hook-form": "For robust form state management in the affiliate modal"
+  "@hookform/resolvers": "For Zod schema validation integration with react-hook-form"
+  "lucide-react": "For scalable vector icons throughout the interface"
+  "clsx": "For conditional class names"
+  "tailwind-merge": "For merging tailwind classes safely"
+
+images:
+  - path: "artifacts/macrenting/public/images/specialist-1.png"
+    description: "Cinematic portrait of a male heavy machinery engineer wearing a safety helmet and dark industrial jacket, dramatic rim lighting with cyan and yellow accents, dark background, highly detailed"
+    aspect_ratio: "1:1"
+  - path: "artifacts/macrenting/public/images/specialist-2.png"
+    description: "Cinematic portrait of a female logistics consultant in a dark sleek corporate outfit, standing in a dimly lit high-tech warehouse, dramatic rim lighting with cyan accents, highly detailed"
+    aspect_ratio: "1:1"
+
+notes:
+  - Using @workspace/api-client-react for TanStack Query hooks generated from OpenAPI.
+  - Creating a global React Context to manage the Affiliate Modal state so it can be triggered from anywhere.
+  - Using Framer Motion for the requested 'reveal' scroll animations.

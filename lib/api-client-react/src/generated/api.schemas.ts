@@ -8,3 +8,30 @@
 export interface HealthStatus {
   status: string;
 }
+
+export interface CreateMemberRequest {
+  name: string;
+  /**
+   * @minimum 1
+   * @maximum 120
+   */
+  age: number;
+  email: string;
+  phone: string;
+}
+
+export interface Member {
+  id: number;
+  name: string;
+  age: number;
+  email: string;
+  phone: string;
+  membershipType: string;
+  membershipCost: number;
+  createdAt: string;
+}
+
+export interface ErrorResponse {
+  error: string;
+  message: string;
+}

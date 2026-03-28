@@ -14,3 +14,16 @@ import * as zod from "zod";
 export const HealthCheckResponse = zod.object({
   status: zod.string(),
 });
+
+/**
+ * Registers a new affiliate member
+ * @summary Register a new member
+ */
+export const createMemberBodyAgeMax = 120;
+
+export const CreateMemberBody = zod.object({
+  name: zod.string(),
+  age: zod.number().min(1).max(createMemberBodyAgeMax),
+  email: zod.string().email(),
+  phone: zod.string(),
+});
